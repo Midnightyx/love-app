@@ -1,0 +1,227 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: system-ui;
+}
+
+body {
+  background: linear-gradient(135deg,#ff9acb,#caa5ff);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  color: white;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 20px 0;
+}
+
+.app{
+  width: 95%;
+  max-width: 420px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+}
+
+header{
+  margin-bottom:20px;
+}
+
+h1{
+  font-size:26px;
+}
+
+.counter{
+  padding:20px;
+  font-size:22px;
+  margin-bottom:25px;
+}
+
+/* GLASSMORPHISM */
+.glass{
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+  position: relative;
+  z-index: 10;
+}
+
+/* HEART BUTTON */
+#loveBtn{
+  width:90px;
+  height:90px;
+  border:none;
+  border-radius:50%;
+  font-size:40px;
+  cursor:pointer;
+  background:white;
+  color:#ff4c8b;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse{
+  0%{transform: scale(1);}
+  50%{transform: scale(1.15);}
+  100%{transform: scale(1);}
+}
+
+.compliment-section{
+  margin-bottom:25px;
+}
+
+#compliment{
+  margin-top:15px;
+  font-size:18px;
+}
+
+/* MINI GAME */
+.mini-game {
+  margin-bottom: 25px;
+  position: relative;
+}
+
+#gameArea {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  border: 2px dashed rgba(255,255,255,0.5);
+  border-radius: 12px;
+  margin-top: 10px;
+  overflow: hidden;
+  touch-action: manipulation;
+}
+
+#gameArea .moving-heart {
+  position: absolute;
+  font-size: 36px;
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.3s ease;
+}
+
+/* GALLERY */
+.gallery{
+  margin-bottom:25px;
+}
+
+.photos{
+  display:flex;
+  gap:10px;
+  overflow-x:auto;
+}
+
+.photos img{
+  width:120px;
+  border-radius:12px;
+}
+
+/* COMMITS */
+.commits ul{
+  list-style:none;
+  text-align:left;
+  font-size:14px;
+  margin-top:10px;
+}
+
+.commits li{
+  margin-bottom:8px;
+}
+
+/* FLOATING BIRTHDAY BUTTON */
+#birthdayFloating{
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 20;
+  padding: 15px 20px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: pulseButton 2s infinite;
+}
+
+#birthdayBtn{
+  padding: 12px 20px;
+  font-size: 18px;
+  border: none;
+  border-radius: 12px;
+  background: white;
+  color: #ff6fa5;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+#birthdayBtn:active{
+  transform: scale(0.95);
+}
+
+#birthdayMessage{
+  margin-top: 10px;
+  font-size: 16px;
+  color: #ffe6f1;
+  text-align: center;
+  max-width: 280px;
+}
+#closeBirthdayMessage {
+  margin-top: 10px;
+  padding: 6px 12px;
+  font-size: 14px;
+  border: none;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.3);
+  color: #ff4c8b;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+#closeBirthdayMessage:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+#closeBirthdayMessage:active {
+  transform: scale(0.95);
+}
+
+/* PULSE ANIMATION FOR FLOATING BUTTON */
+@keyframes pulseButton{
+  0%{transform: translateX(-50%) scale(1);}
+  50%{transform: translateX(-50%) scale(1.05);}
+  100%{transform: translateX(-50%) scale(1);}
+}
+
+/* FULL SCREEN CONFETTI */
+#fullConfettiContainer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none; /* allows clicks through confetti */
+  overflow: visible;
+  z-index: 5;
+}
+
+.fullConfettiPiece{
+  position: absolute;
+  user-select: none;
+  font-size: 24px;
+  opacity: 1;
+  transform: rotate(0deg);
+  animation-name: fallFull;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
+@keyframes fallFull{
+  0%{transform: translateY(0) rotate(0deg); opacity:1;}
+  100%{transform: translateY(120vh) rotate(360deg); opacity:0;}
+}

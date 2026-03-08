@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+
+<!-- Mobile Optimisation -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+<title>Our Love App ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- PWA -->
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#ff6fa5">
+
+</head>
+
+<body>
+
+<div class="app">
+
+  <!-- HEADER -->
+  <header>
+    <h1>Our Love Story ❤️</h1>
+    <p>Time since we became us</p>
+  </header>
+
+  <!-- LOVE COUNTER -->
+  <div class="glass counter">
+    <div id="time">
+      <span id="days">0</span>d
+      <span id="hours">0</span>h
+      <span id="minutes">0</span>m
+      <span id="seconds">0</span>s
+    </div>
+  </div>
+
+  <!-- COMPLIMENT ENGINE -->
+  <div class="compliment-section">
+    <button id="loveBtn">❤️</button>
+    <p id="compliment">Tap the heart ❤️</p>
+  </div>
+
+  <!-- MINI GAME -->
+  <div class="glass mini-game">
+    <h2>Catch the Heart! 💘</h2>
+    <p>Tap as many hearts as you can in 10 seconds!</p>
+    <button id="startGame">Start Game</button>
+    <div id="gameArea"></div>
+    <p id="scoreText"></p>
+  </div>
+
+  <!-- GALLERY -->
+  <div class="glass gallery">
+    <h2>Youuuuuuuuu💘💘💘</h2>
+    <div class="photos">
+      <img src="images/IMG-20260216-WA0021.jpg" alt="Memory 1">
+      <img src="images/IMG-20260216-WA0022.jpg" alt="Memory 2">
+      <img src="images/IMG-20260216-WA0039.jpg" alt="Memory 3">
+      <img src="images/IMG-20260216-WA0045.jpg" alt="Memory 4">
+      <img src="images/IMG-20251210-WA0037.jpg" alt="Memory 5">
+      <img src="images/IMG-20251210-WA0042.jpg" alt="Memory 6">
+      <img src="images/IMG-20251210-WA0043.jpg" alt="Memory 7">
+      <img src="images/IMG-20251210-WA0048.jpg" alt="Memory 8">
+      <img src="images/IMG-20251210-WA0052.jpg" alt="Memory 9">
+      <img src="images/IMG-20251210-WA0055.jpg" alt="Memory 10">
+    </div>
+  </div>
+
+  <!-- COMMIT HISTORY -->
+  <div class="glass commits">
+    <h2>Relationship Commit History</h2>
+    <ul>
+      <li>feat: met the most beautiful girl alive</li>
+      <li>fix: loneliness bug permanently removed</li>
+      <li>feat: infinite hugs support</li>
+      <li>perf: heart beats faster near you</li>
+      <li>security: protected by love encryption</li>
+      <li>update: daily kisses protocol</li>
+      <li>refactor: life improved by 1000%</li>
+      <li>docs: wrote our love story</li>
+    </ul>
+  </div>
+
+</div>
+
+<!-- FLOATING BIRTHDAY BUTTON -->
+<div class="glass birthday-section" id="birthdayFloating">
+  <button id="birthdayBtn">🎂 Open Birthday Message</button>
+  <p id="birthdayMessage"></p>
+  <button id="closeBirthdayMessage">✖ Close</button>
+</div>
+
+<!-- FULL SCREEN CONFETTI -->
+<div id="fullConfettiContainer"></div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
